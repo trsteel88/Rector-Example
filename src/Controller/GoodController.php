@@ -20,9 +20,8 @@ use Symfony\Component\Routing\Attribute\Route;
 class GoodController extends AbstractController
 {
     #[Route('/foo', name: 'good_foo')]
-    public function foo(
-        Request $request,
-    ): JsonResponse {
+    public function foo(): JsonResponse
+    {
         return new JsonResponse([]);
     }
 }
